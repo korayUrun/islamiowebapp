@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Islamio</title>
+  <meta name="description" content="Islamio website">
+  <meta property="og:title" content="Islamio">
+  <meta property="og:description" content="Islamio website">
+  <meta property="og:image" content="app-icon.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:image" content="app-icon.png">
+  <link rel="icon" type="image/png" href="app-icon.png">
+  <link rel="apple-touch-icon" href="app-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body data-page="home">
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <img class="brand-mark-image" src="app-icon.png" alt="Islamio app icon">
+        <span class="brand-copy">
+          <strong>Islamio</strong>
+          <small data-i18n="brand_subtitle">iPhone App</small>
+        </span>
+      </a>
+      <div class="topbar-actions">
+        <nav class="topnav">
+          <a href="#features" data-i18n="nav_features">Features</a>
+          <a href="#privacy" data-i18n="nav_privacy">Privacy</a>
+          <a href="privacy.html" data-i18n="nav_policy">Privacy Policy</a>
+        </nav>
+        <label class="lang-switcher" for="language-switcher">
+          <span data-i18n="language_label">Language</span>
+          <select id="language-switcher" aria-label="Language switcher">
+            <option value="tr">TR</option>
+            <option value="en">EN</option>
+            <option value="ar">AR</option>
+            <option value="de">DE</option>
+            <option value="fr">FR</option>
+          </select>
+        </label>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="hero_eyebrow">Built for prayer, remembrance and daily rhythm</p>
+          <h1 data-i18n="hero_title">A calmer Islamic app for every part of the day.</h1>
+          <p class="hero-text" data-i18n="hero_text">
+            Islamio brings together prayer times, Qibla, dhikr, daily hadith, prayer tracking, widgets,
+            nearby mosque search and a private daily journal in one intentional iPhone experience.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="privacy.html" data-i18n="hero_cta_policy">Read Privacy Policy</a>
+            <a class="button button-secondary" href="#features" data-i18n="hero_cta_features">Explore Features</a>
+          </div>
+          <div class="hero-meta">
+            <span data-i18n="hero_chip_1">Prayer times and widgets</span>
+            <span data-i18n="hero_chip_2">5 language support</span>
+            <span data-i18n="hero_chip_3">Private by design</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-grid">
+        <article class="stat-card">
+          <strong data-i18n="stat_1_title">Prayer times</strong>
+          <p data-i18n="stat_1_text">Automatic calculation methods, city or current location selection, and widget support.</p>
+        </article>
+        <article class="stat-card">
+          <strong data-i18n="stat_2_title">Daily practice</strong>
+          <p data-i18n="stat_2_text">Dhikr counters, prayer completion rings, calendar view and personal reflection tools.</p>
+        </article>
+        <article class="stat-card">
+          <strong data-i18n="stat_3_title">Daily inspiration</strong>
+          <p data-i18n="stat_3_text">Daily hadith, the 99 names of Allah and shareable mubarek messages.</p>
+        </article>
+      </section>
+
+      <section class="feature-section" id="features">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="features_eyebrow">What’s inside</p>
+          <h2 data-i18n="features_title">Designed around real daily use, not feature clutter.</h2>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card feature-card-large">
+            <span class="feature-icon">01</span>
+            <h3 data-i18n="feature_1_title">Prayer times that stay close at hand</h3>
+            <p data-i18n="feature_1_text">Track today’s prayer times, choose the calculation method that fits your region, add reminders and keep a home screen widget ready without reopening the app every hour.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-icon">02</span>
+            <h3 data-i18n="feature_2_title">Qibla and nearby mosque search</h3>
+            <p data-i18n="feature_2_text">Use your location for Qibla direction and quickly find nearby mosques when you need them.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-icon">03</span>
+            <h3 data-i18n="feature_3_title">Dhikr and prayer tracking</h3>
+            <p data-i18n="feature_3_text">Count dhikr, build consistency and review your prayer completion rhythm in a calmer format.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-icon">04</span>
+            <h3 data-i18n="feature_4_title">Daily hadith and Islamic content</h3>
+            <p data-i18n="feature_4_text">Read a daily hadith, browse hadith categories, explore the 99 names and save favorites.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-icon">05</span>
+            <h3 data-i18n="feature_5_title">Private journal</h3>
+            <p data-i18n="feature_5_text">Leave a short note for each day and revisit your own memories later, without needing an account.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-icon">06</span>
+            <h3 data-i18n="feature_6_title">Built for sharing</h3>
+            <p data-i18n="feature_6_text">Share hadith cards, blessed messages and meaningful moments in a format made for social platforms.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="split-section">
+        <div class="split-card">
+          <p class="eyebrow" data-i18n="why_eyebrow">Why Islamio</p>
+          <h2 data-i18n="why_title">A focused iPhone experience.</h2>
+          <p data-i18n="why_text">Islamio is intentionally compact: prayer, orientation, remembrance, inspiration and reflection all live in one place with a consistent visual language.</p>
+        </div>
+
+        <div class="split-card">
+          <p class="eyebrow" data-i18n="languages_eyebrow">Languages</p>
+          <h2 data-i18n="languages_title">Made for an international audience.</h2>
+          <p data-i18n="languages_text">The app currently supports Turkish, English, Arabic, German and French, with widgets and prayer names localized across the experience.</p>
+        </div>
+      </section>
+
+      <section class="privacy-strip" id="privacy">
+        <div>
+          <p class="eyebrow" data-i18n="privacy_eyebrow">Privacy first</p>
+          <h2 data-i18n="privacy_title">Your data should feel owned, not harvested.</h2>
+        </div>
+        <div class="privacy-points">
+          <span data-i18n="privacy_chip_1">Location is used only for prayer times, Qibla and mosque search.</span>
+          <span data-i18n="privacy_chip_2">Journal and usage preferences stay on device.</span>
+          <span data-i18n="privacy_chip_3">No sign-up required to use the app.</span>
+        </div>
+        <a class="button button-primary" href="privacy.html" data-i18n="privacy_cta">Open Full Privacy Policy</a>
+      </section>
+
+      <section class="cta-section">
+        <div class="cta-card">
+          <p class="eyebrow" data-i18n="cta_eyebrow">App Store ready</p>
+          <h2 data-i18n="cta_title">Landing page, privacy page and launch copy in one place.</h2>
+          <p data-i18n="cta_text">Replace the App Store link and support email with your production details, then publish this folder as your public site.</p>
+          <div class="cta-actions">
+            <a class="button button-primary" href="privacy.html" data-i18n="cta_policy">Privacy Policy</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <strong>Islamio</strong>
+        <p data-i18n="footer_text">Prayer times, Qibla, dhikr, journal and daily inspiration for iPhone.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html" data-i18n="footer_home">Home</a>
+        <a href="privacy.html" data-i18n="footer_policy">Privacy Policy</a>
+        <a href="https://www.linkedin.com/in/korayurun" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://github.com/korayUrun" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
