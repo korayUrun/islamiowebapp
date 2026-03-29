@@ -54,25 +54,6 @@ Main app modules inside `IslamioApp/`:
 - `Presentation/` SwiftUI screens and view models
 - `Resources/` localized strings and bundled content
 
-## Getting Started
-
-### Requirements
-
-- Xcode 15 or later
-- iOS 17+ deployment target
-
-### Open the project
-
-```bash
-open Islamio.xcodeproj
-```
-
-### Build from terminal
-
-```bash
-xcodebuild -project Islamio.xcodeproj -scheme Islamio -configuration Debug -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO build
-```
-
 ## Data and Services
 
 - Prayer times are fetched using the AlAdhan API
