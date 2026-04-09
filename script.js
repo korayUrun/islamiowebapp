@@ -18,7 +18,7 @@ const translations = {
       hero_cta_support: "Get Support",
       hero_cta_features: "Explore Features",
       hero_chip_1: "Prayer times and widgets",
-      hero_chip_2: "5 language support",
+      hero_chip_2: "9 language support",
       hero_chip_3: "Private by design",
       mock_header: "Today in Islamio",
       mock_next_label: "Next prayer",
@@ -54,7 +54,7 @@ const translations = {
       why_text: "Islamio is intentionally compact: prayer, orientation, remembrance, inspiration and reflection all live in one place with a consistent visual language.",
       languages_eyebrow: "Languages",
       languages_title: "Made for an international audience.",
-      languages_text: "The app currently supports Turkish, English, Arabic, German and French, with widgets and prayer names localized across the experience.",
+      languages_text: "The app currently supports Turkish, English, Arabic, German, French, Bangla, Bahasa Indonesia, Urdu and Malay, with widgets and prayer names localized across the experience.",
       privacy_eyebrow: "Privacy first",
       privacy_title: "Your data should feel owned, not harvested.",
       privacy_chip_1: "Location is used only for prayer times, Qibla and mosque search.",
@@ -223,7 +223,7 @@ const translations = {
       hero_cta_support: "Destek Al",
       hero_cta_features: "Özellikleri İncele",
       hero_chip_1: "Namaz vakitleri ve widget",
-      hero_chip_2: "5 dil desteği",
+      hero_chip_2: "9 dil desteği",
       hero_chip_3: "Gizlilik odaklı",
       mock_header: "Bugün Islamio'da",
       mock_next_label: "Sıradaki namaz",
@@ -259,7 +259,7 @@ const translations = {
       why_text: "Islamio bilinçli şekilde sade tutuldu: namaz, yön bulma, zikir, ilham ve tefekkür aynı görsel dil içinde bir arada.",
       languages_eyebrow: "Diller",
       languages_title: "Uluslararası kullanım için hazır.",
-      languages_text: "Uygulama şu anda Türkçe, İngilizce, Arapça, Almanca ve Fransızca destekler; widget ve namaz isimleri de buna göre yerelleştirilir.",
+      languages_text: "Uygulama şu anda Türkçe, İngilizce, Arapça, Almanca, Fransızca, Bangla, Bahasa Indonesia, Urdu ve Malayca destekler; widget ve namaz isimleri de buna göre yerelleştirilir.",
       privacy_eyebrow: "Önce gizlilik",
       privacy_title: "Verilerin sahip olduğun bir şey gibi hissettirmeli, toplanan bir şey gibi değil.",
       privacy_chip_1: "Konum yalnızca namaz vakitleri, kıble ve cami arama için kullanılır.",
@@ -428,7 +428,7 @@ const translations = {
       hero_cta_support: "احصل على الدعم",
       hero_cta_features: "استكشف المزايا",
       hero_chip_1: "مواقيت الصلاة والويدجت",
-      hero_chip_2: "دعم 5 لغات",
+      hero_chip_2: "دعم 9 لغات",
       hero_chip_3: "مصمم بخصوصية",
       mock_header: "اليوم في Islamio",
       mock_next_label: "الصلاة التالية",
@@ -464,7 +464,7 @@ const translations = {
       why_text: "تم تصميم Islamio ليبقى بسيطاً بوعي: الصلاة والاتجاه والذكر والإلهام والتأمل في مكان واحد بلغة بصرية متناسقة.",
       languages_eyebrow: "اللغات",
       languages_title: "جاهز لجمهور دولي.",
-      languages_text: "يدعم التطبيق حالياً التركية والإنجليزية والعربية والألمانية والفرنسية، مع ترجمة الأسماء والمحتوى في الويدجت أيضاً.",
+      languages_text: "يدعم التطبيق حالياً التركية والإنجليزية والعربية والألمانية والفرنسية والبنغالية والإندونيسية والأردية والملايوية، مع ترجمة الأسماء والمحتوى في الويدجت أيضاً.",
       privacy_eyebrow: "الخصوصية أولاً",
       privacy_title: "يجب أن تشعر أن بياناتك ملك لك، لا أنها مادة للاستخراج.",
       privacy_chip_1: "يُستخدم الموقع فقط لمواقيت الصلاة والقبلة والبحث عن المساجد.",
@@ -633,7 +633,7 @@ const translations = {
       hero_cta_support: "Support erhalten",
       hero_cta_features: "Funktionen entdecken",
       hero_chip_1: "Gebetszeiten und Widgets",
-      hero_chip_2: "5 Sprachen",
+      hero_chip_2: "9 Sprachen",
       hero_chip_3: "Privatsphäre im Fokus",
       mock_header: "Heute in Islamio",
       mock_next_label: "Nächstes Gebet",
@@ -669,7 +669,7 @@ const translations = {
       why_text: "Islamio ist bewusst kompakt gehalten: Gebet, Richtung, Dhikr, Inspiration und Reflexion an einem Ort mit konsistenter visueller Sprache.",
       languages_eyebrow: "Sprachen",
       languages_title: "Für ein internationales Publikum gemacht.",
-      languages_text: "Die App unterstützt derzeit Türkisch, Englisch, Arabisch, Deutsch und Französisch, inklusive lokalisierter Widgets und Gebetsnamen.",
+      languages_text: "Die App unterstützt derzeit Türkisch, Englisch, Arabisch, Deutsch, Französisch, Bengalisch, Bahasa Indonesia, Urdu und Malaiisch, inklusive lokalisierter Widgets und Gebetsnamen.",
       privacy_eyebrow: "Datenschutz zuerst",
       privacy_title: "Deine Daten sollten sich wie dein Eigentum anfühlen, nicht wie Rohmaterial.",
       privacy_chip_1: "Der Standort wird nur für Gebetszeiten, Qibla und Moscheesuche verwendet.",
@@ -838,7 +838,7 @@ const translations = {
       hero_cta_support: "Obtenir de l’aide",
       hero_cta_features: "Découvrir les fonctionnalités",
       hero_chip_1: "Horaires de prière et widgets",
-      hero_chip_2: "Support de 5 langues",
+      hero_chip_2: "Support de 9 langues",
       hero_chip_3: "Pensé pour la confidentialité",
       mock_header: "Aujourd’hui dans Islamio",
       mock_next_label: "Prochaine prière",
@@ -874,7 +874,7 @@ const translations = {
       why_text: "Islamio reste volontairement compact : prière, orientation, dhikr, inspiration et réflexion se retrouvent dans un même langage visuel cohérent.",
       languages_eyebrow: "Langues",
       languages_title: "Pensé pour une audience internationale.",
-      languages_text: "L’application prend actuellement en charge le turc, l’anglais, l’arabe, l’allemand et le français, avec widgets et noms de prières localisés.",
+      languages_text: "L’application prend actuellement en charge le turc, l’anglais, l’arabe, l’allemand, le français, le bangla, le bahasa indonésien, l’ourdou et le malais, avec widgets et noms de prières localisés.",
       privacy_eyebrow: "La confidentialité d’abord",
       privacy_title: "Vos données doivent vous appartenir, pas vous donner l’impression d’être exploitées.",
       privacy_chip_1: "La position est utilisée uniquement pour les horaires, la Qibla et la recherche de mosquées.",
@@ -1026,13 +1026,97 @@ const translations = {
   }
 };
 
+translations.bn = {
+  home: {
+    ...translations.en.home,
+    language_label: "ভাষা",
+    hero_chip_2: "৯টি ভাষা সমর্থন",
+    languages_text: "অ্যাপটি বর্তমানে Turkish, English, Arabic, German, French, Bangla, Bahasa Indonesia, Urdu এবং Malay সমর্থন করে; widget এবং prayer name-ও লোকালাইজড।"
+  },
+  privacy: {
+    ...translations.en.privacy,
+    language_label: "ভাষা"
+  },
+  support: {
+    ...translations.en.support,
+    language_label: "ভাষা"
+  },
+  terms: {
+    ...translations.en.terms,
+    language_label: "ভাষা"
+  }
+};
+
+translations.id = {
+  home: {
+    ...translations.en.home,
+    language_label: "Bahasa",
+    hero_chip_2: "Dukungan 9 bahasa",
+    languages_text: "Aplikasi ini saat ini mendukung Turkish, English, Arabic, German, French, Bangla, Bahasa Indonesia, Urdu, dan Malay, dengan widget dan nama salat yang juga dilokalkan."
+  },
+  privacy: {
+    ...translations.en.privacy,
+    language_label: "Bahasa"
+  },
+  support: {
+    ...translations.en.support,
+    language_label: "Bahasa"
+  },
+  terms: {
+    ...translations.en.terms,
+    language_label: "Bahasa"
+  }
+};
+
+translations.ur = {
+  home: {
+    ...translations.en.home,
+    language_label: "زبان",
+    hero_chip_2: "9 زبانوں کی سپورٹ",
+    languages_text: "ایپ اس وقت Turkish, English, Arabic, German, French, Bangla, Bahasa Indonesia, Urdu اور Malay کو سپورٹ کرتی ہے، اور widgets اور prayer names بھی مقامی بنائے گئے ہیں۔"
+  },
+  privacy: {
+    ...translations.en.privacy,
+    language_label: "زبان"
+  },
+  support: {
+    ...translations.en.support,
+    language_label: "زبان"
+  },
+  terms: {
+    ...translations.en.terms,
+    language_label: "زبان"
+  }
+};
+
+translations.ms = {
+  home: {
+    ...translations.en.home,
+    language_label: "Bahasa",
+    hero_chip_2: "Sokongan 9 bahasa",
+    languages_text: "Aplikasi ini kini menyokong Turkish, English, Arabic, German, French, Bangla, Bahasa Indonesia, Urdu dan Malay, dengan widget serta nama solat yang turut dilokalkan."
+  },
+  privacy: {
+    ...translations.en.privacy,
+    language_label: "Bahasa"
+  },
+  support: {
+    ...translations.en.support,
+    language_label: "Bahasa"
+  },
+  terms: {
+    ...translations.en.terms,
+    language_label: "Bahasa"
+  }
+};
+
 function applyTranslations(language) {
   const page = document.body.dataset.page;
   const locale = translations[language]?.[page] ?? translations.en[page];
   if (!locale) return;
 
   document.documentElement.lang = language;
-  document.documentElement.dir = language === "ar" ? "rtl" : "ltr";
+  document.documentElement.dir = ["ar", "ur"].includes(language) ? "rtl" : "ltr";
   document.title = locale.meta_title;
 
   const metaDescription = document.querySelector('meta[name="description"]');
