@@ -546,10 +546,15 @@ const translations = {
       section_10_li_2: "يمكنك إيقاف الإشعارات في أي وقت.",
       section_10_li_3: "يمكنك حذف البيانات المدعومة من إعدادات التطبيق عند توفرها.",
       section_10_li_4: "يمكنك حذف التطبيق لإزالة البيانات المحلية المخزنة على جهازك.",
-      section_11_title: "11. التغييرات على هذه السياسة",
-      section_11_text: "قد نقوم بتحديث سياسة الخصوصية من وقت لآخر. وإذا أجرينا تغييرات مهمة، فسنحدّث تاريخ السريان في هذه الصفحة.",
-      section_12_title: "12. التواصل",
-      section_12_text: "إذا كانت لديك أسئلة حول سياسة الخصوصية هذه، يمكنك التواصل معنا عبر:",
+      section_11_title: "11. الإفصاحات الإعلانية وAdMob",
+      section_11_text_1: "قد يستخدم Islamio خدمة Google AdMob لعرض الإعلانات داخل التطبيق. وقد تعالج مزودات الإعلانات قدراً محدوداً من المعلومات التقنية ومعلومات الاستخدام لتحسين عرض الإعلانات وقياس الأداء وإظهار محتوى أكثر صلة حيثما كان ذلك مسموحاً.",
+      section_11_text_2: "بالنسبة للإعلانات المخصصة، قد يطلب التطبيق الوصول إلى معرّفات الجهاز مثل معرّف المعلنين (IDFA) من خلال إطار شفافية تتبع التطبيقات من Apple. ويمكنك قبول إذن التتبع أو رفضه، كما يمكنك إدارته لاحقاً من إعدادات التطبيق أو من إعدادات الجهاز.",
+      section_11_text_3: "قد يستخدم مزودو الإعلانات ملفات تعريف الارتباط أو تقنيات مشابهة وفقاً لسياساتهم الخاصة لدعم عرض الإعلانات والتحكم في التكرار ومنع الاحتيال والتخصيص. يمكنك معرفة المزيد عن كيفية استخدام Google للمعلومات في الإعلانات من خلال وثائق الخصوصية والإعلانات الخاصة بها.",
+      section_11_text_4: "إذا كنت موجوداً في المنطقة الاقتصادية الأوروبية أو المملكة المتحدة أو سويسرا، فقد تكون لديك حقوق في طلب الوصول إلى البيانات الشخصية المعالجة لأغراض الإعلان أو التحليلات أو تصحيحها أو حذفها، وذلك وفقاً للقانون المعمول به.",
+      section_12_title: "12. التغييرات على هذه السياسة",
+      section_12_text: "قد نقوم بتحديث سياسة الخصوصية من وقت لآخر. وإذا أجرينا تغييرات مهمة، فسنحدّث تاريخ السريان في هذه الصفحة.",
+      section_13_title: "13. التواصل",
+      section_13_text: "إذا كانت لديك أسئلة حول سياسة الخصوصية هذه، يمكنك التواصل معنا عبر:",
       footer_text: "استبدل الروابط ببياناتك الفعلية قبل النشر.",
       footer_home: "الرئيسية",
       footer_support: "الدعم",
@@ -752,10 +757,15 @@ const translations = {
       section_10_li_2: "Du kannst Benachrichtigungen jederzeit deaktivieren.",
       section_10_li_3: "Du kannst unterstützte Daten über die App-Einstellungen löschen.",
       section_10_li_4: "Du kannst die App deinstallieren, um lokal gespeicherte Daten zu entfernen.",
-      section_11_title: "11. Änderungen dieser Richtlinie",
-      section_11_text: "Wir können diese Datenschutzrichtlinie von Zeit zu Zeit aktualisieren. Bei wesentlichen Änderungen passen wir das Gültigkeitsdatum auf dieser Seite an.",
-      section_12_title: "12. Kontakt",
-      section_12_text: "Bei Fragen zu dieser Datenschutzrichtlinie kannst du uns hier erreichen:",
+      section_11_title: "11. Werbung und AdMob-Hinweise",
+      section_11_text_1: "Islamio kann Google AdMob verwenden, um innerhalb der App Werbung anzuzeigen. Werbeanbieter können begrenzte technische und Nutzungsinformationen verarbeiten, um die Auslieferung von Werbung zu verbessern, die Leistung zu messen und, soweit zulassig, relevantere Inhalte anzuzeigen.",
+      section_11_text_2: "Für personalisierte Werbung kann die App im Rahmen von Apples App Tracking Transparency auf Gerätekennungen wie die Identifier for Advertisers (IDFA) zugreifen wollen. Du kannst die Tracking-Erlaubnis akzeptieren oder ablehnen und sie später auch in den App-Einstellungen oder den Geräteeinstellungen verwalten.",
+      section_11_text_3: "Werbeanbieter können Cookies oder ähnliche Technologien nach ihren eigenen Richtlinien verwenden, um die Auslieferung von Werbung, Frequenzbegrenzung, Betrugsprävention und Personalisierung zu unterstützen. Mehr dazu, wie Google Informationen für Werbung verwendet, findest du in den Datenschutz- und Werberichtlinien von Google.",
+      section_11_text_4: "Wenn du dich im Europäischen Wirtschaftsraum, im Vereinigten Königreich oder in der Schweiz befindest, hast du nach geltendem Recht möglicherweise das Recht, Zugang zu personenbezogenen Daten zu verlangen, die für Werbe- oder Analysezwecke verarbeitet werden, sowie deren Berichtigung oder Löschung zu verlangen.",
+      section_12_title: "12. Änderungen dieser Richtlinie",
+      section_12_text: "Wir können diese Datenschutzrichtlinie von Zeit zu Zeit aktualisieren. Bei wesentlichen Änderungen passen wir das Gültigkeitsdatum auf dieser Seite an.",
+      section_13_title: "13. Kontakt",
+      section_13_text: "Bei Fragen zu dieser Datenschutzrichtlinie kannst du uns hier erreichen:",
       footer_text: "Bitte vor der Veröffentlichung die Links mit echten Angaben ersetzen.",
       footer_home: "Startseite",
       footer_support: "Support",
@@ -958,10 +968,15 @@ const translations = {
       section_10_li_2: "Vous pouvez désactiver les notifications à tout moment.",
       section_10_li_3: "Vous pouvez supprimer les données prises en charge depuis les réglages de l’application lorsque cela est disponible.",
       section_10_li_4: "Vous pouvez désinstaller l’application pour supprimer les données locales de votre appareil.",
-      section_11_title: "11. Modifications de cette politique",
-      section_11_text: "Nous pouvons mettre à jour cette politique de confidentialité de temps à autre. En cas de changement important, nous mettrons à jour la date d’effet sur cette page.",
-      section_12_title: "12. Contact",
-      section_12_text: "Si vous avez des questions sur cette politique de confidentialité, vous pouvez nous contacter à :",
+      section_11_title: "11. Publicite et informations AdMob",
+      section_11_text_1: "Islamio peut utiliser Google AdMob pour afficher des publicites dans l'application. Les fournisseurs de publicite peuvent traiter un volume limite d'informations techniques et d'utilisation afin d'ameliorer la diffusion des annonces, mesurer les performances et afficher un contenu plus pertinent lorsque cela est autorise.",
+      section_11_text_2: "Pour la publicite personnalisee, l'application peut demander l'acces a des identifiants d'appareil tels que l'identifiant publicitaire (IDFA) via le cadre App Tracking Transparency d'Apple. Cette autorisation peut etre acceptee ou refusee par vous, puis geree plus tard depuis les reglages de l'application ou ceux de votre appareil.",
+      section_11_text_3: "Les fournisseurs publicitaires peuvent utiliser des cookies ou des technologies similaires conformement a leurs propres politiques pour prendre en charge la diffusion des annonces, le controle de la frequence, la prevention de la fraude et la personnalisation. Vous pouvez en savoir plus sur la maniere dont Google utilise les informations publicitaires dans sa documentation relative a la confidentialite et a la publicite.",
+      section_11_text_4: "Si vous etes situe dans l'Espace economique europeen, au Royaume-Uni ou en Suisse, vous pouvez disposer de droits vous permettant de demander l'acces, la rectification ou la suppression des donnees personnelles traitees a des fins publicitaires ou analytiques, sous reserve du droit applicable.",
+      section_12_title: "12. Modifications de cette politique",
+      section_12_text: "Nous pouvons mettre a jour cette politique de confidentialite de temps a autre. En cas de changement important, nous mettrons a jour la date d'effet sur cette page.",
+      section_13_title: "13. Contact",
+      section_13_text: "Si vous avez des questions sur cette politique de confidentialite, vous pouvez nous contacter a :",
       footer_text: "Remplacez les liens par vos informations réelles avant publication.",
       footer_home: "Accueil",
       footer_support: "Support",
@@ -1602,6 +1617,8 @@ function applyTranslations(language) {
     const key = node.dataset.i18n;
     if (locale[key]) {
       node.textContent = locale[key];
+    } else if (translations.en?.[page]?.[key]) {
+      node.textContent = translations.en[page][key];
     } else if (translations[language]?.home?.[key]) {
       node.textContent = translations[language].home[key];
     } else if (translations.en.home[key]) {
@@ -1611,7 +1628,11 @@ function applyTranslations(language) {
 
   document.querySelectorAll("[data-i18n-html]").forEach((node) => {
     const key = node.dataset.i18nHtml;
-    if (locale[key]) node.innerHTML = locale[key];
+    if (locale[key]) {
+      node.innerHTML = locale[key];
+    } else if (translations.en?.[page]?.[key]) {
+      node.innerHTML = translations.en[page][key];
+    }
   });
 }
 
