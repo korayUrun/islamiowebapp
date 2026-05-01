@@ -1,7 +1,7 @@
 const translations = {
   en: {
     home: {
-      store_availability: "Live on App Store, coming soon to Google Play!",
+      store_availability: "Download on the App Store",
       meta_title: "Islamio | Prayer Times, Qibla, Dhikr and Daily Inspiration",
       meta_description: "Islamio brings prayer times, Qibla direction, dhikr, daily hadith, prayer tracking, widgets and a private Islamic journal into one calm iPhone experience.",
       og_description: "Prayer times, Qibla, dhikr, daily hadith, widgets and a private Islamic journal for iPhone.",
@@ -15,6 +15,7 @@ const translations = {
       hero_eyebrow: "Built for prayer, remembrance and daily rhythm",
       hero_title: "A calmer Islamic app for every part of the day.",
       hero_text: "Islamio brings together prayer times, Qibla, dhikr, daily hadith, prayer tracking, widgets, nearby mosque search and a private daily journal in one intentional iPhone experience.",
+      hero_cta_store: "View on App Store",
       hero_cta_policy: "Read Privacy Policy",
       hero_cta_support: "Get Support",
       hero_cta_features: "Explore Features",
@@ -63,8 +64,9 @@ const translations = {
       privacy_chip_3: "No sign-up required to use the app.",
       privacy_cta: "Open Full Privacy Policy",
       cta_eyebrow: "App Store ready",
-      cta_title: "Landing page, privacy page and launch copy in one place.",
-      cta_text: "Use this site for privacy, support and Terms of Use links in your App Store submission.",
+      cta_title: "Download Islamio and keep the essential links close.",
+      cta_text: "Islamio is now live on the App Store with prayer times, Qibla, mosque search, widgets and a privacy-first daily experience.",
+      cta_store: "Open in App Store",
       cta_policy: "Privacy Policy",
       cta_terms: "Terms of Use",
       cta_support: "Support",
@@ -212,7 +214,7 @@ const translations = {
   },
   tr: {
     home: {
-      store_availability: "App Store'da yayında, Google Play'e çok yakında!",
+      store_availability: "App Store'dan indir",
       meta_title: "Islamio | Namaz Vakitleri, Kıble, Zikir ve Günlük İlham",
       meta_description: "Islamio; namaz vakitleri, kıble yönü, zikir, günlük hadis, namaz takibi, widget ve özel günlük notlarını tek bir sade iPhone deneyiminde bir araya getirir.",
       og_description: "iPhone için namaz vakitleri, kıble, zikir, günlük hadis, widget ve özel günlük notları.",
@@ -226,6 +228,7 @@ const translations = {
       hero_eyebrow: "Namaz, zikir ve günlük manevi ritim için tasarlandı",
       hero_title: "Günün her anına eşlik eden daha sakin bir İslami uygulama.",
       hero_text: "Islamio; namaz vakitleri, kıble, zikir, günlük hadis, namaz takibi, widget, yakın cami arama ve özel günlük notlarını tek bir özenli iPhone deneyiminde buluşturur.",
+      hero_cta_store: "App Store'da Gör",
       hero_cta_policy: "Gizlilik Politikasını Oku",
       hero_cta_support: "Destek Al",
       hero_cta_features: "Özellikleri İncele",
@@ -274,8 +277,9 @@ const translations = {
       privacy_chip_3: "Uygulama için hesap açman gerekmez.",
       privacy_cta: "Tam Gizlilik Politikasını Aç",
       cta_eyebrow: "App Store'a hazır",
-      cta_title: "Landing page, privacy page ve lansman metni tek yerde.",
-      cta_text: "Bu siteyi App Store başvurunda gizlilik, destek ve Kullanım Şartları bağlantıları için kullanabilirsin.",
+      cta_title: "Islamio'yu indir, temel bağlantılara tek yerden ulaş.",
+      cta_text: "Islamio artık App Store'da; namaz vakitleri, kıble, yakın camiler, widget'lar ve gizlilik odaklı günlük deneyimiyle yayında.",
+      cta_store: "App Store'u Aç",
       cta_policy: "Gizlilik Politikası",
       cta_terms: "Kullanım Şartları",
       cta_support: "Destek",
@@ -423,7 +427,7 @@ const translations = {
   },
   ar: {
     home: {
-      store_availability: "متاح في App Store، وقريباً في Google Play!",
+      store_availability: "حمّل التطبيق من App Store",
       meta_title: "Islamio | مواقيت الصلاة والقبلة والذكر والإلهام اليومي",
       meta_description: "يجمع Islamio بين مواقيت الصلاة والقبلة والذكر والحديث اليومي وتتبع الصلاة والويدجت والمذكرات الخاصة في تجربة iPhone هادئة.",
       og_description: "مواقيت الصلاة والقبلة والذكر والحديث اليومي والويدجت والمذكرات الخاصة على iPhone.",
@@ -485,8 +489,8 @@ const translations = {
       privacy_chip_3: "لا حاجة لإنشاء حساب لاستخدام التطبيق.",
       privacy_cta: "افتح سياسة الخصوصية الكاملة",
       cta_eyebrow: "جاهز للمتجر",
-      cta_title: "صفحة هبوط وصفحة خصوصية ونص إطلاق في مكان واحد.",
-      cta_text: "يمكنك استخدام هذا الموقع لروابط الخصوصية والدعم وشروط الاستخدام في App Store.",
+      cta_title: "حمّل Islamio واحتفظ بالروابط الأساسية في مكان واحد.",
+      cta_text: "أصبح Islamio متاحاً الآن على App Store مع مواقيت الصلاة والقبلة والمساجد القريبة والويدجت وتجربة يومية تركّز على الخصوصية.",
       cta_policy: "سياسة الخصوصية",
       cta_terms: "شروط الاستخدام",
       cta_support: "الدعم",
@@ -634,7 +638,7 @@ const translations = {
   },
   de: {
     home: {
-      store_availability: "Live im App Store, bald bei Google Play!",
+      store_availability: "Im App Store laden",
       meta_title: "Islamio | Gebetszeiten, Qibla, Dhikr und tägliche Inspiration",
       meta_description: "Islamio vereint Gebetszeiten, Qibla-Richtung, Dhikr, täglichen Hadith, Gebetsverfolgung, Widgets und ein privates Tagebuch in einer ruhigen iPhone-Erfahrung.",
       og_description: "Gebetszeiten, Qibla, Dhikr, täglicher Hadith, Widgets und private Notizen für das iPhone.",
@@ -696,8 +700,8 @@ const translations = {
       privacy_chip_3: "Kein Konto erforderlich.",
       privacy_cta: "Vollständige Datenschutzrichtlinie öffnen",
       cta_eyebrow: "Bereit für den App Store",
-      cta_title: "Landingpage, Datenschutzseite und Launch-Text an einem Ort.",
-      cta_text: "Du kannst diese Website für Datenschutz-, Support- und Nutzungsbedingungen-Links im App Store verwenden.",
+      cta_title: "Lade Islamio und halte alle wichtigen Links an einem Ort bereit.",
+      cta_text: "Islamio ist jetzt im App Store mit Gebetszeiten, Qibla, Moscheesuche, Widgets und einem datenschutzorientierten Alltagserlebnis verfügbar.",
       cta_policy: "Datenschutzrichtlinie",
       cta_terms: "Nutzungsbedingungen",
       cta_support: "Support",
@@ -845,7 +849,7 @@ const translations = {
   },
   fr: {
     home: {
-      store_availability: "Disponible sur l'App Store, bientôt sur Google Play !",
+      store_availability: "Télécharger sur l’App Store",
       meta_title: "Islamio | Horaires de prière, Qibla, Dhikr et inspiration quotidienne",
       meta_description: "Islamio réunit les horaires de prière, la Qibla, le dhikr, le hadith du jour, le suivi des prières, les widgets et un journal privé dans une expérience iPhone apaisée.",
       og_description: "Horaires de prière, Qibla, dhikr, hadith quotidien, widgets et journal privé sur iPhone.",
@@ -907,8 +911,8 @@ const translations = {
       privacy_chip_3: "Aucun compte n’est nécessaire.",
       privacy_cta: "Ouvrir la politique de confidentialité complète",
       cta_eyebrow: "Prêt pour l’App Store",
-      cta_title: "Landing page, page de confidentialité et texte de lancement au même endroit.",
-      cta_text: "Vous pouvez utiliser ce site pour les liens de confidentialité, support et conditions d’utilisation dans l’App Store.",
+      cta_title: "Téléchargez Islamio et gardez les liens essentiels à portée de main.",
+      cta_text: "Islamio est maintenant disponible sur l’App Store avec les horaires de prière, la Qibla, la recherche de mosquées, des widgets et une expérience quotidienne pensée pour la confidentialité.",
       cta_policy: "Politique de confidentialité",
       cta_terms: "Conditions d’utilisation",
       cta_support: "Support",
@@ -1059,7 +1063,7 @@ const translations = {
 translations.bn = {
   home: {
     ...translations.en.home,
-    store_availability: "অ্যাপ স্টোরে উপলব্ধ, গুগল প্লে-তে খুব শিগগিরই আসছে!",
+    store_availability: "App Store থেকে ডাউনলোড করুন",
     meta_title: "Islamio | নামাজের সময়, কিবলা, জিকির এবং প্রতিদিনের অনুপ্রেরণা",
     meta_description: "Islamio আপনার জন্য নামাজের সময়, কিবলার দিক, জিকির, প্রতিদিনের হাদিস, নামাজ ট্র্যাকিং, উইজেট নিয়ে আসে।",
     og_description: "নামাজের সময়, কিবলা, জিকির, প্রতিদিনের হাদিস, আইফোনের জন্য উইজেট।",
@@ -1103,8 +1107,8 @@ translations.bn = {
     privacy_chip_3: "কোনো সাইন আপ প্রয়োজন নেই।",
     privacy_cta: "সম্পূর্ণ নীতি দেখুন",
     cta_eyebrow: "App Store প্রস্তুত",
-    cta_title: "ল্যান্ডিং পেজ, গোপনীয়তা পাতা এবং লঞ্চ কপি এক জায়গায়।",
-    cta_text: "App Store সাবমিশনের জন্য এখানে গোপনীয়তা, সাপোর্ট এবং শর্তাবলীর লিঙ্কগুলি ব্যবহার করুন।",
+    cta_title: "Islamio ডাউনলোড করুন, দরকারি লিংকগুলো এক জায়গায় রাখুন।",
+    cta_text: "Islamio এখন App Store-এ লাইভ; নামাজের সময়, কিবলা, কাছাকাছি মসজিদ, উইজেট এবং প্রাইভেসি-ফার্স্ট দৈনন্দিন অভিজ্ঞতা নিয়ে।",
     cta_policy: "গোপনীয়তা নীতি",
     cta_terms: "শর্তাবলী",
     cta_support: "সাপোর্ট",
@@ -1194,7 +1198,7 @@ translations.bn = {
 translations.id = {
   home: {
     ...translations.en.home,
-    store_availability: "Tersedia di App Store, segera hadir di Google Play!",
+    store_availability: "Unduh di App Store",
     meta_title: "Islamio | Waktu Salat, Kiblat, Zikir, dan Inspirasi Harian",
     meta_description: "Islamio menghadirkan waktu salat, arah Kiblat, zikir, hadis harian, pelacakan salat, widget, dan jurnal pribadi ke dalam satu pengalaman iPhone yang tenang.",
     og_description: "Waktu salat, Kiblat, zikir, hadis harian, widget, dan jurnal Islam pribadi untuk iPhone.",
@@ -1238,8 +1242,8 @@ translations.id = {
     privacy_chip_3: "Tanpa pendaftaran.",
     privacy_cta: "Buka Kebijakan Privasi Penuh",
     cta_eyebrow: "Siap untuk App Store",
-    cta_title: "Landing page, halaman privasi, dan salinan peluncuran di satu tempat.",
-    cta_text: "Gunakan situs ini untuk tautan privasi, dukungan, dan Syarat Penggunaan di App Store Anda.",
+    cta_title: "Unduh Islamio dan simpan tautan penting dalam satu tempat.",
+    cta_text: "Islamio kini sudah live di App Store dengan waktu salat, arah Kiblat, pencarian masjid terdekat, widget, dan pengalaman harian yang mengutamakan privasi.",
     cta_policy: "Kebijakan Privasi",
     cta_terms: "Syarat Penggunaan",
     cta_support: "Dukungan",
@@ -1329,7 +1333,7 @@ translations.id = {
 translations.ur = {
   home: {
     ...translations.en.home,
-    store_availability: "App Store پر دستیاب، Google Play پر جلد آرہا ہے!",
+    store_availability: "App Store سے ڈاؤن لوڈ کریں",
     meta_title: "Islamio | نماز کے اوقات، قبلہ، ذکر اور روزمرہ کی ترغیب",
     meta_description: "Islamio نماز کے اوقات، قبلے کی سمت، ذکر، روزانہ کی حدیث، نماز کی ٹریکنگ اور ویجیٹس ایک پرسکون آئی فون کے تجربے میں لاتا ہے۔",
     og_description: "آئی فون کے لیے نماز کے اوقات، قبلہ، ذکر، روزانہ کی حدیث، اور نجی ڈائری۔",
@@ -1373,8 +1377,8 @@ translations.ur = {
     privacy_chip_3: "کوئی سائن اپ درکار نہیں۔",
     privacy_cta: "مکمل پرائیویسی پالیسی کھولیں",
     cta_eyebrow: "App Store کے لیے تیار",
-    cta_title: "لینڈنگ پیج، رازداری کا صفحہ، اور لانچ کاپی ایک جگہ۔",
-    cta_text: "اس سائٹ کو اپنی App Store کی پیشکشوں میں رازداری، تعاون، اور شرائط کے لنکس کے لیے استعمال کریں۔",
+    cta_title: "Islamio ڈاؤن لوڈ کریں اور اہم لنکس ایک ہی جگہ رکھیں۔",
+    cta_text: "Islamio اب App Store پر دستیاب ہے، جس میں نماز کے اوقات، قبلہ، قریبی مساجد، widgets اور رازداری پر مبنی روزمرہ تجربہ شامل ہے۔",
     cta_policy: "رازداری کی پالیسی",
     cta_terms: "شرائط",
     cta_support: "سپورٹ",
@@ -1464,7 +1468,7 @@ translations.ur = {
 translations.ms = {
   home: {
     ...translations.en.home,
-    store_availability: "Tersedia di App Store, akan datang ke Google Play!",
+    store_availability: "Muat turun di App Store",
     meta_title: "Islamio | Waktu Solat, Kiblat, Zikir dan Inspirasi Harian",
     meta_description: "Islamio menghimpunkan wWaktu solat, arah Kiblat, zikir, hadis harian, penjejak solat, widget dan jurnal peribadi dalam satu aplikasi iPhone yang tenang.",
     og_description: "Waktu solat, Kiblat, zikir, hadis harian, widget dan jurnal Islamik peribadi untuk iPhone.",
@@ -1508,8 +1512,8 @@ translations.ms = {
     privacy_chip_3: "Tiada pendaftaran diperlukan.",
     privacy_cta: "Buka Dasar Privasi Penuh",
     cta_eyebrow: "Sedia untuk App Store",
-    cta_title: "Pautan sokongan, privasi, dan salinan pelancaran di satu tempat.",
-    cta_text: "Gunakan tapak ini untuk pautan privasi, sokongan dan Terma Penggunaan di App Store anda.",
+    cta_title: "Muat turun Islamio dan simpan pautan penting di satu tempat.",
+    cta_text: "Islamio kini tersedia di App Store dengan waktu solat, Kiblat, carian masjid berdekatan, widget dan pengalaman harian yang mengutamakan privasi.",
     cta_policy: "Dasar Privasi",
     cta_terms: "Terma Penggunaan",
     cta_support: "Sokongan",

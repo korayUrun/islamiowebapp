@@ -105,6 +105,10 @@ a {
   flex-wrap: wrap;
 }
 
+.announcement-bar a:hover {
+  color: #b8ffd5;
+}
+
 /* Topbar */
 .topbar {
   position: sticky;
